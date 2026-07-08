@@ -20,6 +20,11 @@ public class Palindrome {
 //            System.out.println("not a palindrome");
 //        }
 
+        System.out.println("develop branch");
+        System.out.println("develop branch");
+        System.out.println("develop branch");
+        System.out.println("develop branch");
+        
         String str = "pop";
         String rev = new StringBuilder("pop").reverse().toString();
         if (str.equals(rev)){
@@ -27,4 +32,5 @@ public class Palindrome {
         }
         else System.out.println("its not a palindrome");
     }
+
 }
